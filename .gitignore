@@ -2,3 +2,5 @@
 __pycache__/
 logs/
 data/
+notebooks/inventory.db
+
